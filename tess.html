@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .custom-select {
+        background-color: brown;
+        padding: 10px;
+        width: 500px;
+      }
+
+      #sel {
+        background-color: aqua;
+        width: 100%;
+      }
+
+      #sel option {
+        color: brown;
+        font-size: 1rem;
+        width: 300px;
+      }
+    </style>
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="number" min="0" max="any" id="input" />
+    <div class="custom-select">
+      <select id="sel">
+        <option value="0">Select car:</option>
+        <option value="1">Audi</option>
+        <option value="2">BMW</option>
+        <option value="3">Citroen</option>
+        <option value="4">Ford</option>
+        <option value="5">Honda</option>
+        <option value="6">Jaguar</option>
+        <option value="7">Land Rover</option>
+        <option value="8">Mercedes</option>
+        <option value="9">Mini</option>
+        <option value="10">Nissan</option>
+        <option value="11">Toyota</option>
+        <option value="12">Volvo</option>
+      </select>
+    </div>
+  </body>
+  <script>
+    const sel = document.getElementById("sel");
+    console.log(sel.options[sel.selectedIndex].value);
+    console.log(sel);
+
+    sel.addEventListener("change", () => {
+      console.log("Selected value : " + sel.options[sel.selectedIndex].value);
+    });
+
+    const input = document.getElementById("input");
+    input.addEventListener("change", () => {
+      console.log(input.value);
+    });
+  </script>
+</html>

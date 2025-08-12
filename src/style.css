@@ -1,0 +1,26 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: var(--color-background);
+}
+
+:root {
+  /* Base Colors */
+  --color-background: #f8f5f2;
+  --color-headline: #232323;
+  --color-paragraph: #222525;
+  --color-button: #078080;
+  --color-button-text: #232323;
+  --color-illustration-stroke: #232323;
+
+  /* Main Colors */
+  --color-main: #fffffe;
+  --color-highlight: #078080;
+  --color-secondary: #f45d48;
+  --color-tertiary: #f8f5f2;
+}

@@ -340,6 +340,8 @@ nav ul li .kalkulator:hover {
     padding: 0;
     background-color: transparent;
     min-width: auto;
+    max-height: 300px; /* atau tinggi yang sesuai */
+    overflow-y: auto;
   }
 
   .menu-kalkulator ul {
